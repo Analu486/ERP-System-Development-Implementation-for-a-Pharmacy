@@ -1,4 +1,4 @@
-# 💊 ERP System Development & Implementation for a Pharmacy
+# 💊 End-to-end Project Management & Technical deployment of an ERP system covering supply chain modules, risk matrices, and regulatory compliance
 
 ## 📝 Project Overview
 This project involves the end-to-end design, development, and implementation of a robust, local-server Enterprise Resource Planning (ERP) system tailored for a pharmacy operation. The system bridges full-stack software development with supply chain automation, targeting inventory control, sales workflow optimization, and strict regional regulatory compliance for medium-sized healthcare retail operations.
