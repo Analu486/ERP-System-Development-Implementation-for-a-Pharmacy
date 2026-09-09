@@ -1,13 +1,13 @@
-# 💊 End-to-end Project Management & Technical deployment of an ERP system covering supply chain modules, risk matrices, and regulatory compliance
+# 💊  Pharmaceutical Inventory Control, Procurement & COFEPRIS Compliance System
 
 ## 📝 Project Overview
-This project involves the end-to-end design, development, and implementation of a robust, local-server Enterprise Resource Planning (ERP) system tailored for a pharmacy operation. The system bridges full-stack software development with supply chain automation, targeting inventory control, sales workflow optimization, and strict regional regulatory compliance for medium-sized healthcare retail operations.
+This project focuses on the design and implementation of an end-to-end inventory management and procurement optimization system tailored for pharmaceutical retail operations. The solution automates stock classification (generics, antibiotics, line items), ensures strict regional COFEPRIS regulatory compliance, optimizes safety stock levels, and streamlines purchasing workflows to eliminate stockouts and reduce expiration mermas (FEFO control).
 
-## 🛠️ Technical Toolkit & Architecture
-* **Backend & Software Logic:** C#, VB.NET
-* **Data Layer & Storage:** SQL Server (Relational database design, triggers, stored procedures)
-* **Automation & Analytics:** Python
-* **Deployment Architecture:** Local-server infrastructure
+## 🛠️ Data & Operational Toolkit
+
+- **Data Engineering & Database Management:** SQL Server (Relational database design, triggers, stored procedures, data validation)
+- **Analytics & Process Automation:** Python (Data cleaning, automated report generation)
+- **Inventory & Supply Chain Focus:** FEFO Control, COFEPRIS Traceability, Automated Reorder Points (Procurement), Safety Stock Optimization
 
 ## 📌 Key Modules & Implementations
 * **Supply Chain Automation & Inventory Control:** Developed specialized modules to streamline purchasing, reduce stockouts, and manage batch tracking efficiently for medium-sized operations.
